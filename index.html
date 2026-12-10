@@ -197,7 +197,7 @@
               into one study planner: an LLM extracts tasks and deadlines, tested code resolves the
               dates.
             </p>
-            <p class="metric">95% precision on a 32-case extraction test set</p>
+            <p class="metric">95% precision on 32 hand-labelled messages · 233 unit tests</p>
             <p class="stack">Next.js · SQLite · Gemini · Docker</p>
             <ul class="links">
               <li><a href="https://github.com/faressjebali/tandhim">GitHub</a></li>
@@ -206,10 +206,10 @@
           <li class="project">
             <h3>table-to-till</h3>
             <p>
-              QR ordering at the table, a staff PWA, and an agent that types every sale into a
+              QR ordering at the table, a staff PWA, and an agent that types every order into a
               café's legacy Windows till, which has no API.
             </p>
-            <p class="metric">~600 automated tests across 4 apps · team of two</p>
+            <p class="metric">604 automated tests across 4 apps · 60/60 orders on a till emulator · team of two</p>
             <p class="stack">TypeScript · React · Node.js · PostgreSQL · Python UI automation</p>
             <ul class="links">
               <li><a href="https://github.com/faressjebali/table-to-till">GitHub</a></li>
@@ -217,12 +217,25 @@
             </ul>
           </li>
           <li class="project">
+            <h3>job-search-portal</h3>
+            <p>
+              Tunisian job board: scrapers collect offers from three job sites, a pipeline classifies
+              and de-duplicates them, and a FastAPI + React portal serves them from my homelab. My part:
+              scraping, pipeline, portal and deployment; my teammate built the classifier.
+            </p>
+            <p class="metric">3,900+ offers refreshed 4 times a day · macro-F1 0.79 · team of two</p>
+            <p class="stack">Python · FastAPI · React · scikit-learn · Docker</p>
+            <ul class="links">
+              <li><a href="https://github.com/idrissrb/job-search-portal">GitHub</a></li>
+            </ul>
+          </li>
+          <li class="project">
             <h3>homelab</h3>
             <p>
-              A recycled laptop turned always-on home server: tandhim, a Matrix server with a
-              messaging bridge, and a motion-detection camera, all in Docker.
+              A recycled laptop turned always-on home server: tandhim, the job portal, a Matrix server
+              with a messaging bridge, and a motion-detection camera, all in Docker.
             </p>
-            <p class="metric">3 services on 4 GB of RAM · 0 ports open to the Internet</p>
+            <p class="metric">4 services on 4 GB of RAM · 0 ports open to the Internet</p>
             <p class="stack">Ubuntu Server · Docker Compose · Tailscale</p>
             <ul class="links">
               <li><a href="https://github.com/faressjebali/homelab">GitHub</a></li>
